@@ -1,4 +1,4 @@
-#GitHub User Finder#
+# GitHub User Finder
 
 The purpose of this project was to create an app which would make a call to the GitHub API (https://api.github.com/.) and display some basic profile information for any user when searched by username. In this exercise our calls were synchronous, but in future cases we will use asynchronous calls.
 

@@ -24,3 +24,13 @@ There is also a function built in so that if the user searches a username that d
 ## Task 2 #
 Task:
 Develop a Tic-Tac-Toe game with Angular JS
+
+Users are presented with an empty board and a start button which upon clicking will active the code allowing the spaces to be marked by one of the markers - either an X or and O.
+![lab2.2-start](https://github.com/eldq5d/UMKC-CS490/blob/master/Wiki%20Images/Lab2.2%20start.png?raw=truel)
+![lab2.2-mid](https://github.com/eldq5d/UMKC-CS490/blob/master/Wiki%20Images/Lab%202.2%20-%20middle.png?raw=true)
+
+Users can take turns placing their markers in the spaces until someone has won, or a tie occurs.
+https://github.com/eldq5d/UMKC-CS490/blob/master/Wiki%20Images/Lab%202.2%20-%20won.png?raw=true
+
+At this point, a message is displayed notifying the user(s) of which player, either X or O, has won the game. I intended to include a restart button with this app as well, but ran out of time to complete this task - I may come back and update that later.
+ 

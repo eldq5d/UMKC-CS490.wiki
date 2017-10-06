@@ -1,4 +1,4 @@
-#D3 Tree - Zoom
+# D3 Tree - Zoom
 
 Task: From the in-class use case, implement one or more of the following features:
 1. Drag and Drop
